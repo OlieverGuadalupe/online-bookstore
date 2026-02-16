@@ -72,9 +72,12 @@ class Cart {
 
         $stmt = $this->conn->prepare($query);
         $stmt->bindParam(':user_id', $user_id);
-        $stmt->execute();
-
-        return $stmt->fetchAll(PDO::FETCH_ASSOC);
+        if($stmt->execute()) {
+        $items = $stmt->fetchAll(PDO::FETCH_ASSOC);
+            return $items ?: []; // Return empty array if no items found
+        }
+        
+        return []; // Return empty array if query fails
     }
 
     /**

@@ -46,6 +46,13 @@ class Order {
             $stmt->bindParam(':zip', $shipping_info['zip']);
             $stmt->bindParam(':phone', $shipping_info['phone']);
             $stmt->bindParam(':payment_method', $shipping_info['payment_method']);
+            
+            if (empty($cart_items) || !is_array($cart_items)) {
+                return [
+                    'success' => false, 
+                    'error' => 'Your cart is empty. Please add items before checking out.'
+                ];
+            }
 
             $stmt->execute();
             $order_id = $this->conn->lastInsertId();

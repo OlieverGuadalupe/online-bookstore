@@ -1,15 +1,14 @@
 <?php
-require_once 'database.php';
-
-$query = $pdo->query("SELECT COUNT(*) as count FROM books");
-$row = $query->fetch();
-
-echo "<h1>Database Test</h1>";
-echo "Total books in database: " . $row['count'] . "<br>";
-
-if ($row['count'] == 0) {
-    echo "<b style='color:red;'>Warning: No books found. Please run the SQL inserts above.</b>";
-} else {
-    echo "<b style='color:green;'>Success: Database has data.</b>";
+require_once 'config/database.php';
+try {
+    $db = new Database();
+    $conn = $db->getConnection();
+    if($conn) {
+        echo "✅ Connection Successful!<br>";
+        $stmt = $conn->query("SELECT COUNT(*) as count FROM books");
+        $row = $stmt->fetch();
+        echo "📚 Books in database: " . $row['count'];
+    }
+} catch (Exception $e) {
+    echo "❌ Error: " . $e->getMessage();
 }
-?>

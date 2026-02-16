@@ -36,12 +36,12 @@ class Book {
             $query = "SELECT DISTINCT b.* 
                       FROM " . $this->table . " b
                       INNER JOIN book_categories bc ON b.id = bc.book_id
-                      WHERE bc.category_id = :category_id AND b.status = 'available'
+                      WHERE bc.category_id = :category_id AND b.status = 'active'
                       ORDER BY b.created_at DESC
                       LIMIT :limit OFFSET :offset";
         } else {
             $query = "SELECT * FROM " . $this->table . "
-                      WHERE status = 'available'
+                      WHERE status = 'active'
                       ORDER BY created_at DESC
                       LIMIT :limit OFFSET :offset";
         }
@@ -67,7 +67,7 @@ class Book {
         $query = "SELECT * FROM " . $this->table . "
                   WHERE (MATCH(title, author, description) AGAINST(:keyword IN NATURAL LANGUAGE MODE)
                   OR isbn LIKE :isbn_keyword)
-                  AND status = 'available'
+                  AND status = 'active'
                   ORDER BY 
                     CASE 
                       WHEN title LIKE :exact_keyword THEN 1
@@ -127,7 +127,7 @@ class Book {
      */
     public function getFeaturedBooks($limit = 8) {
         $query = "SELECT * FROM " . $this->table . "
-                  WHERE featured = 1 AND status = 'available'
+                  WHERE featured = 1 AND status = 'active'
                   ORDER BY views DESC, created_at DESC
                   LIMIT :limit";
 
@@ -264,11 +264,11 @@ class Book {
             $query = "SELECT COUNT(DISTINCT b.id) as total 
                       FROM " . $this->table . " b
                       INNER JOIN book_categories bc ON b.id = bc.book_id
-                      WHERE bc.category_id = :category_id AND b.status = 'available'";
+                      WHERE bc.category_id = :category_id AND b.status = 'active'";
             $stmt = $this->conn->prepare($query);
             $stmt->bindParam(':category_id', $category_id);
         } else {
-            $query = "SELECT COUNT(*) as total FROM " . $this->table . " WHERE status = 'available'";
+            $query = "SELECT COUNT(*) as total FROM " . $this->table . " WHERE status = 'active'";
             $stmt = $this->conn->prepare($query);
         }
         
@@ -284,7 +284,7 @@ class Book {
         $query = "SELECT COUNT(*) as total FROM " . $this->table . "
                   WHERE (MATCH(title, author, description) AGAINST(:keyword IN NATURAL LANGUAGE MODE)
                   OR isbn LIKE :isbn_keyword)
-                  AND status = 'available'";
+                  AND status = 'active'";
 
         $stmt = $this->conn->prepare($query);
         $keyword = htmlspecialchars(strip_tags($keyword));

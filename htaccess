@@ -1,0 +1,159 @@
+# Online Bookstore - Apache Configuration
+# Security, Performance, and URL Rewriting
+
+# Enable Rewrite Engine
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+    
+    # Force HTTPS (uncomment for production)
+    # RewriteCond %{HTTPS} off
+    # RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+    
+    # Remove trailing slashes
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_URI} (.+)/$
+    RewriteRule ^ %1 [R=301,L]
+</IfModule>
+
+# Security Headers
+<IfModule mod_headers.c>
+    # Prevent clickjacking
+    Header set X-Frame-Options "SAMEORIGIN"
+    
+    # Prevent MIME sniffing
+    Header set X-Content-Type-Options "nosniff"
+    
+    # XSS Protection
+    Header set X-XSS-Protection "1; mode=block"
+    
+    # Referrer Policy
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+    
+    # Content Security Policy (adjust as needed)
+    Header set Content-Security-Policy "default-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://fonts.googleapis.com https://fonts.gstatic.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com;"
+</IfModule>
+
+# Disable Directory Browsing
+Options -Indexes
+
+# Default Character Set
+AddDefaultCharset UTF-8
+
+# File Extensions
+AddType application/javascript .js
+AddType text/css .css
+
+# GZIP Compression
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json
+</IfModule>
+
+# Browser Caching
+<IfModule mod_expires.c>
+    ExpiresActive On
+    
+    # Images
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+    ExpiresByType image/x-icon "access plus 1 year"
+    
+    # CSS and JavaScript
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    
+    # Fonts
+    ExpiresByType font/ttf "access plus 1 year"
+    ExpiresByType font/otf "access plus 1 year"
+    ExpiresByType font/woff "access plus 1 year"
+    ExpiresByType font/woff2 "access plus 1 year"
+    
+    # HTML
+    ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+
+# Protect Configuration Files
+<FilesMatch "\.(htaccess|htpasswd|ini|log|sh|sql|md)$">
+    Require all denied
+</FilesMatch>
+
+# Protect specific directories
+<DirectoryMatch "^/.*/config">
+    Require all denied
+</DirectoryMatch>
+
+<DirectoryMatch "^/.*/logs">
+    Require all denied
+</DirectoryMatch>
+
+# Protect install.php after installation
+# <Files "install.php">
+#     Require all denied
+# </Files>
+
+# Custom Error Pages
+ErrorDocument 404 /views/errors/404.php
+ErrorDocument 403 /views/errors/403.php
+ErrorDocument 500 /views/errors/500.php
+
+# Prevent access to sensitive files
+<Files ".env">
+    Require all denied
+</Files>
+
+<Files "composer.json">
+    Require all denied
+</Files>
+
+<Files "composer.lock">
+    Require all denied
+</Files>
+
+<Files "package.json">
+    Require all denied
+</Files>
+
+# Prevent execution of PHP files in uploads directory
+<Directory "public/uploads">
+    <FilesMatch "\.php$">
+        Require all denied
+    </FilesMatch>
+</Directory>
+
+# File Upload Size (adjust as needed)
+php_value upload_max_filesize 10M
+php_value post_max_size 10M
+
+# PHP Settings
+php_value max_execution_time 30
+php_value max_input_time 60
+php_value memory_limit 128M
+
+# Session Security
+php_value session.cookie_httponly 1
+php_value session.cookie_secure 0
+php_value session.use_only_cookies 1
+
+# Error Reporting (disable in production)
+php_flag display_errors Off
+php_flag display_startup_errors Off
+php_value error_reporting E_ALL
+
+# Enable OPcache (if available)
+php_flag opcache.enable On
+php_value opcache.memory_consumption 128
+php_value opcache.max_accelerated_files 10000
+php_value opcache.revalidate_freq 60
+
+# Prevent access to backup files
+<FilesMatch "\.(bak|config|sql|fla|psd|ini|log|sh|inc|swp|dist)$">
+    Require all denied
+</FilesMatch>
+
+# Limit Request Methods
+<LimitExcept GET POST HEAD>
+    Require all denied
+</LimitExcept>

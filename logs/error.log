@@ -1,0 +1,248 @@
+[16-Feb-2026 21:40:07 Asia/Manila] Order creation failed: SQLSTATE[HY093]: Invalid parameter number
+[16-Feb-2026 21:40:33 Asia/Manila] Order creation failed: SQLSTATE[HY093]: Invalid parameter number
+[16-Feb-2026 22:05:51 Asia/Manila] Order creation failed: SQLSTATE[HY093]: Invalid parameter number
+[16-Feb-2026 22:17:31 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'featured' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:134
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(134): PDO->prepare('SELECT * FROM b...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\index.php(14): Book->getFeaturedBooks(8)
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 134
+[16-Feb-2026 22:17:41 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'featured' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:134
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(134): PDO->prepare('SELECT * FROM b...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\index.php(14): Book->getFeaturedBooks(8)
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 134
+[16-Feb-2026 22:18:14 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:272
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(272): PDO->prepare('SELECT COUNT(*)...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\views\admin\dashboard.php(13): Book->countBooks()
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 272
+[16-Feb-2026 22:18:16 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:272
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(272): PDO->prepare('SELECT COUNT(*)...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\views\admin\dashboard.php(13): Book->countBooks()
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 272
+[16-Feb-2026 22:19:37 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'featured' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:134
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(134): PDO->prepare('SELECT * FROM b...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\index.php(14): Book->getFeaturedBooks(8)
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 134
+[16-Feb-2026 22:19:40 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'featured' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:134
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(134): PDO->prepare('SELECT * FROM b...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\index.php(14): Book->getFeaturedBooks(8)
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 134
+[16-Feb-2026 22:19:42 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:272
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(272): PDO->prepare('SELECT COUNT(*)...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\views\admin\dashboard.php(13): Book->countBooks()
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 272
+[16-Feb-2026 22:19:44 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'featured' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:134
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(134): PDO->prepare('SELECT * FROM b...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\index.php(14): Book->getFeaturedBooks(8)
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 134
+[16-Feb-2026 22:19:56 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'featured' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:134
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(134): PDO->prepare('SELECT * FROM b...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\index.php(14): Book->getFeaturedBooks(8)
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 134
+[16-Feb-2026 22:20:31 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'featured' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:134
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(134): PDO->prepare('SELECT * FROM b...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\index.php(14): Book->getFeaturedBooks(8)
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 134
+[16-Feb-2026 22:20:31 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'featured' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:134
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(134): PDO->prepare('SELECT * FROM b...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\index.php(14): Book->getFeaturedBooks(8)
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 134
+[16-Feb-2026 22:21:21 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'featured' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:134
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(134): PDO->prepare('SELECT * FROM b...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\index.php(14): Book->getFeaturedBooks(8)
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 134
+[16-Feb-2026 22:21:25 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'featured' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:134
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(134): PDO->prepare('SELECT * FROM b...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\index.php(14): Book->getFeaturedBooks(8)
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 134
+[16-Feb-2026 22:21:27 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'featured' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:134
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(134): PDO->prepare('SELECT * FROM b...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\index.php(14): Book->getFeaturedBooks(8)
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 134
+[16-Feb-2026 22:21:29 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:272
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(272): PDO->prepare('SELECT COUNT(*)...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\views\admin\dashboard.php(13): Book->countBooks()
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 272
+[16-Feb-2026 22:21:44 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'featured' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:134
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(134): PDO->prepare('SELECT * FROM b...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\index.php(14): Book->getFeaturedBooks(8)
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 134
+[16-Feb-2026 22:23:00 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'featured' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:134
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(134): PDO->prepare('SELECT * FROM b...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\index.php(14): Book->getFeaturedBooks(8)
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 134
+[16-Feb-2026 22:23:02 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'featured' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:134
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(134): PDO->prepare('SELECT * FROM b...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\index.php(14): Book->getFeaturedBooks(8)
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 134
+[16-Feb-2026 22:23:04 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:272
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(272): PDO->prepare('SELECT COUNT(*)...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\views\admin\dashboard.php(13): Book->countBooks()
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 272
+[16-Feb-2026 22:23:14 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:272
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(272): PDO->prepare('SELECT COUNT(*)...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\views\admin\dashboard.php(13): Book->countBooks()
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 272
+[16-Feb-2026 22:27:11 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'featured' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:134
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(134): PDO->prepare('SELECT * FROM b...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\index.php(14): Book->getFeaturedBooks(8)
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 134
+[16-Feb-2026 22:27:56 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'featured' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:134
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(134): PDO->prepare('SELECT * FROM b...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\index.php(14): Book->getFeaturedBooks(8)
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 134
+[16-Feb-2026 22:27:58 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'featured' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:134
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(134): PDO->prepare('SELECT * FROM b...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\index.php(14): Book->getFeaturedBooks(8)
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 134
+[16-Feb-2026 22:28:01 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:272
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(272): PDO->prepare('SELECT COUNT(*)...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\views\admin\dashboard.php(13): Book->countBooks()
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 272
+[16-Feb-2026 22:30:18 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'featured' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:134
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(134): PDO->prepare('SELECT * FROM b...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\index.php(14): Book->getFeaturedBooks(8)
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 134
+[16-Feb-2026 22:31:48 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'featured' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:134
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(134): PDO->prepare('SELECT * FROM b...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\index.php(14): Book->getFeaturedBooks(8)
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 134
+[16-Feb-2026 22:33:41 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:134
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(134): PDO->prepare('SELECT * FROM b...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\index.php(14): Book->getFeaturedBooks(8)
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 134
+[16-Feb-2026 22:33:44 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:134
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(134): PDO->prepare('SELECT * FROM b...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\index.php(14): Book->getFeaturedBooks(8)
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 134
+[16-Feb-2026 22:33:46 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php:272
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php(272): PDO->prepare('SELECT COUNT(*)...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\views\admin\dashboard.php(13): Book->countBooks()
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Book.php on line 272
+[16-Feb-2026 22:35:23 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Category.php:45
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Category.php(45): PDO->prepare('SELECT * FROM c...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\index.php(17): Category->getTopCategories()
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Category.php on line 45
+[16-Feb-2026 22:35:52 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'display_order' in 'order clause' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Category.php:45
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Category.php(45): PDO->prepare('SELECT * FROM c...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\index.php(17): Category->getTopCategories()
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Category.php on line 45
+[16-Feb-2026 22:41:00 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'first_name' in 'field list' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\User.php:121
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\User.php(121): PDO->prepare('SELECT id, emai...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\views\auth\profile.php(16): User->getUserById('1')
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\User.php on line 121
+[16-Feb-2026 22:41:18 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'first_name' in 'field list' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\User.php:76
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\User.php(76): PDO->prepare('SELECT id, emai...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\views\auth\login.php(24): User->login('admin@bookstore...', 'admin123')
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\User.php on line 76
+[16-Feb-2026 22:41:44 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'first_name' in 'field list' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\User.php:76
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\User.php(76): PDO->prepare('SELECT id, emai...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\views\auth\login.php(24): User->login('admin@bookstore...', 'admin123')
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\User.php on line 76
+[16-Feb-2026 22:44:04 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'first_name' in 'field list' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\User.php:76
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\User.php(76): PDO->prepare('SELECT id, emai...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\views\auth\login.php(24): User->login('admin@bookstore...', 'admin123')
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\User.php on line 76
+[16-Feb-2026 22:45:50 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'city' in 'field list' in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\User.php:37
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\models\User.php(37): PDO->prepare('INSERT INTO use...')
+#1 F:\OLIEVER\Xampp\htdocs\online-bookstore\views\auth\register.php(48): User->register()
+#2 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\User.php on line 37
+[16-Feb-2026 22:46:55 Asia/Manila] Error [2]: Undefined array key "full_name" in F:\OLIEVER\Xampp\htdocs\online-bookstore\views\auth\profile.php on line 142
+[16-Feb-2026 22:46:55 Asia/Manila] Error [8192]: htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in F:\OLIEVER\Xampp\htdocs\online-bookstore\views\auth\profile.php on line 142
+[16-Feb-2026 22:47:08 Asia/Manila] Error [2]: Undefined array key "password" in F:\OLIEVER\Xampp\htdocs\online-bookstore\views\auth\profile.php on line 91
+[16-Feb-2026 22:47:08 Asia/Manila] Error [8192]: password_verify(): Passing null to parameter #2 ($hash) of type string is deprecated in F:\OLIEVER\Xampp\htdocs\online-bookstore\views\auth\profile.php on line 91
+[16-Feb-2026 22:47:08 Asia/Manila] Error [2]: Undefined array key "full_name" in F:\OLIEVER\Xampp\htdocs\online-bookstore\views\auth\profile.php on line 142
+[16-Feb-2026 22:47:08 Asia/Manila] Error [8192]: htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in F:\OLIEVER\Xampp\htdocs\online-bookstore\views\auth\profile.php on line 142
+[16-Feb-2026 22:54:44 Asia/Manila] PHP Warning:  Undefined array key "language" in F:\OLIEVER\Xampp\htdocs\online-bookstore\views\books\details.php on line 64
+[16-Feb-2026 22:54:44 Asia/Manila] PHP Warning:  Undefined array key "pages" in F:\OLIEVER\Xampp\htdocs\online-bookstore\views\books\details.php on line 65
+[16-Feb-2026 22:55:00 Asia/Manila] Order creation failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'subtotal' in 'field list'
+[16-Feb-2026 22:57:46 Asia/Manila] Order creation failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'tax' in 'field list'
+[16-Feb-2026 23:01:54 Asia/Manila] Order creation failed: SQLSTATE[HY093]: Invalid parameter number
+[16-Feb-2026 23:03:49 Asia/Manila] Order creation failed: SQLSTATE[HY093]: Invalid parameter number
+[16-Feb-2026 23:06:21 Asia/Manila] Order creation failed: SQLSTATE[HY093]: Invalid parameter number
+[16-Feb-2026 23:07:49 Asia/Manila] Order creation failed: SQLSTATE[HY093]: Invalid parameter number
+[16-Feb-2026 23:08:06 Asia/Manila] PHP Warning:  Undefined array key "language" in F:\OLIEVER\Xampp\htdocs\online-bookstore\views\books\details.php on line 64
+[16-Feb-2026 23:08:06 Asia/Manila] PHP Warning:  Undefined array key "pages" in F:\OLIEVER\Xampp\htdocs\online-bookstore\views\books\details.php on line 65
+[16-Feb-2026 23:11:32 Asia/Manila] Order creation failed: SQLSTATE[HY093]: Invalid parameter number
+[16-Feb-2026 23:15:01 Asia/Manila] Order creation failed: SQLSTATE[HY093]: Invalid parameter number
+[16-Feb-2026 23:16:14 Asia/Manila] Order creation failed: SQLSTATE[HY093]: Invalid parameter number
+[16-Feb-2026 23:17:14 Asia/Manila] Order creation failed: SQLSTATE[HY093]: Invalid parameter number
+[16-Feb-2026 23:25:13 Asia/Manila] Error [2]: Undefined variable $params in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Order.php on line 50
+[16-Feb-2026 23:25:13 Asia/Manila] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Order.php:50
+Stack trace:
+#0 F:\OLIEVER\Xampp\htdocs\online-bookstore\views\cart\process_order.php(32): Order->createOrder('6', Array, Array, Array)
+#1 {main}
+  thrown in F:\OLIEVER\Xampp\htdocs\online-bookstore\models\Order.php on line 50
+[16-Feb-2026 23:29:35 Asia/Manila] Order creation failed: SQLSTATE[HY093]: Invalid parameter number
+[16-Feb-2026 23:30:13 Asia/Manila] Order creation failed: SQLSTATE[HY093]: Invalid parameter number
+[16-Feb-2026 23:33:50 Asia/Manila] Order creation failed: SQLSTATE[HY093]: Invalid parameter number

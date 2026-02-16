@@ -7,9 +7,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isLoggedIn()) {
     $cartModel = new Cart($db);
     $orderModel = new Order($db);
 
-    // 1. Get Cart Data
-    $cart_items = $cartModel->getCartItems($user_id);
-    $totals = $cartModel->calculateTotals($user_id);
+    // 1. Get Cart Data - Force an empty array if null is returned
+    $cart_items = $cartModel->getCartItems($user_id) ?? []; 
+    $totals = $cartModel->calculateTotals($user_id) ?? ['subtotal' => 0, 'tax' => 0, 'total' => 0];
 
     if (empty($cart_items)) {
         setFlashMessage("Your cart is empty.", "danger");
